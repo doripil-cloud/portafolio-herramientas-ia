@@ -40,7 +40,7 @@ demo = gr.Interface(
         label="Resultados de la clasificación"
     ),
     title="Clasificador de imágenes con MobileNet V2",
-    description="Sube una imagen para obtener las 3 etiquetas más probables con su porcentaje usando google/mobilenet_v2_1.0_224.",
+    description="Carga una fotografía y descubre qué objetos reconoce el modelo MobileNet V2. La aplicación mostrará las tres predicciones principales con su nivel de confianza.",
 )
 
 if __name__ == "__main__":
