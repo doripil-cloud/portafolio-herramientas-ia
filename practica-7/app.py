@@ -18,7 +18,7 @@ def clasificar(imagen):
     y su porcentaje correspondiente.
     """
     if imagen is None:
-    return {"mensaje": "Por favor, sube una imagen para comenzar."}
+     return {"mensaje": "Por favor, sube una imagen para comenzar."}
 
     resultados = clasificador(imagen, top_k=3)
 
