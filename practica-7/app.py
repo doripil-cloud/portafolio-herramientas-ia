@@ -35,7 +35,10 @@ def clasificar(imagen):
 demo = gr.Interface(
     fn=clasificar,
     inputs=gr.Image(type="pil", label="Sube una imagen"),
-    outputs=gr.JSON(label="Top 3 etiquetas más probables"),
+    outputs=gr.Label(
+        num_top_classes=3,
+        label="Resultados de la clasificación"
+    ),
     title="Clasificador de imágenes con MobileNet V2",
     description="Sube una imagen para obtener las 3 etiquetas más probables con su porcentaje usando google/mobilenet_v2_1.0_224.",
 )
